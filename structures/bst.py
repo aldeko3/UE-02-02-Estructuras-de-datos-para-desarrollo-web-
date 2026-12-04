@@ -1,23 +1,22 @@
 from __future__ import annotations
-from typing import Optional
-from models import Product
+from models.models import Product
 
 
 class BSTNode:
     def __init__(self, product: Product):
         self.product = product
-        self.left: Optional[BSTNode] = None
-        self.right: Optional[BSTNode] = None
+        self.left: BSTNode | None = None
+        self.right: BSTNode | None = None
 
 
 class ProductBST:
     def __init__(self):
-        self.root: Optional[BSTNode] = None
+        self.root: BSTNode | None = None
 
     def insert(self, product: Product) -> None:
         self.root = self._insert(self.root, product)
 
-    def _insert(self, node: Optional[BSTNode], product: Product) -> BSTNode:
+    def _insert(self, node: BSTNode | None, product: Product) -> BSTNode:
         if node is None:
             return BSTNode(product)
         if product.id < node.product.id:
@@ -28,7 +27,7 @@ class ProductBST:
             node.product = product
         return node
 
-    def search(self, product_id: int) -> Optional[Product]:
+    def search(self, product_id: int) -> Product | None:
         node = self.root
         while node is not None:
             if product_id == node.product.id:
@@ -41,7 +40,7 @@ class ProductBST:
         self._in_order(self.root, result)
         return result
 
-    def _in_order(self, node: Optional[BSTNode], result: list[Product]) -> None:
+    def _in_order(self, node: BSTNode | None, result: list[Product]) -> None:
         if node is None:
             return
         self._in_order(node.left, result)
