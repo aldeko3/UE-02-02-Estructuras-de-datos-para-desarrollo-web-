@@ -26,7 +26,7 @@ class ProductUpdate(BaseModel):
 
 class Order(BaseModel):
     id: int = Field(..., gt=0, examples=[100])
-    customer: str = Field(..., min_length=1, max_length=100, examples=["Ana"])
+    customer: str = Field(..., min_length=1, max_length=100, examples=["Asier"])
     items: list[OrderItem] = Field(..., min_length=1)
     status: str = Field(default="pending", examples=["pending"])
     total: float = Field(default=0.0, ge=0)
@@ -34,14 +34,14 @@ class Order(BaseModel):
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
 
-    
+
 class OrderItem(BaseModel):
     product_id: int = Field(..., gt=0, examples=[1])
     quantity: int = Field(..., gt=0, examples=[2])
 
 
 class OrderCreate(BaseModel):
-    customer: str = Field(..., min_length=1, max_length=100, examples=["Ana"])
+    customer: str = Field(..., min_length=1, max_length=100, examples=["Asier"])
     items: list[OrderItem] = Field(..., min_length=1)
 
 
