@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "customer": "Cliente 1",
+    "items": [
+      {
+        "product_id": 1,
+        "quantity": 1
+      }
+    ],
+    "status": "pending",
+    "total": 0.0,
+    "created_at": "2026-12-04T19:52:16.782251+00:00"
+  },
+  {
+    "id": 2,
+    "customer": "Cliente 2",
+    "items": [
+      {
+        "product_id": 1,
+        "quantity": 2
+      }
+    ],
+    "status": "pending",
+    "total": 0.0,
+    "created_at": "2026-12-04T19:52:16.782272+00:00"
+  }
+]

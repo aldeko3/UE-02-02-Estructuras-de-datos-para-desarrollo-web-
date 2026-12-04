@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Producto 1",
+    "description": null,
+    "price": 10.0,
+    "stock": 5
+  },
+  {
+    "id": 2,
+    "name": "Producto 2",
+    "description": null,
+    "price": 20.0,
+    "stock": 5
+  },
+  {
+    "id": 3,
+    "name": "Producto 3",
+    "description": null,
+    "price": 30.0,
+    "stock": 5
+  },
+  {
+    "id": 4,
+    "name": "Monitor",
+    "description": null,
+    "price": 100.0,
+    "stock": 5
+  },
+  {
+    "id": 5,
+    "name": "Teclado RGB",
+    "description": null,
+    "price": 50.0,
+    "stock": 3
+  }
+]
